@@ -1,0 +1,6 @@
+{
+  "name": "SinaniNet Billing & Management System",
+  "description": "Enterprise Multi-Hotspot Internet Billing, MikroTik Management, Voucher POS & Public ISP Portal for SinaniNet Uganda",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
